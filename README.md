@@ -1,4 +1,4 @@
-# 은퇴 후 살 집 후보 (경기 남부)
+# 은퇴 후 살 집 후보 (경기 남부 · 인천 연수구)
 
 웹페이지: https://seanyun.github.io/apt-retire-candidates/
 
